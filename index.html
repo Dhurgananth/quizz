@@ -6,12 +6,12 @@
 <title>Microsoft Placement Quiz</title>
 <style>
 :root{--navy:#101b2e;--navy2:#1d2d47;--blue:#4169e1;--blue2:#eaf0ff;--ink:#17243a;--muted:#697586;--line:#e5e9f0;--bg:#f4f6fb;--green:#16834a;--greenbg:#e9f8ef;--red:#c43d45;--redbg:#fff0f0}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+*{box-sizing:border-box}body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
 .app{min-height:100vh;display:flex}.sidebar{width:250px;background:var(--navy);color:#eaf0fa;padding:26px 18px;display:flex;flex-direction:column;flex-shrink:0}.brand{font-size:18px;font-weight:800;letter-spacing:.2px;padding:0 12px 34px}.brand span{display:block;font-size:11px;color:#91a3bd;font-weight:600;letter-spacing:1.5px;margin-top:5px}.nav-label{font-size:10px;color:#8294ae;letter-spacing:1.4px;padding:0 14px 10px}.nav button{display:block;width:100%;text-align:left;background:transparent;border:0;color:#c6d1e0;padding:14px 14px;border-radius:11px;margin:3px 0;font-size:14px;cursor:pointer}.nav button.active,.nav button:hover{background:#263954;color:white}.side-note{margin-top:auto;background:#1a2a42;border:1px solid #30445f;border-radius:14px;padding:16px;font-size:12px;line-height:1.6;color:#aebdd0}.side-note strong{display:block;color:white;font-size:13px;margin-bottom:5px}
 main{flex:1;min-width:0;padding:34px clamp(18px,5vw,72px);max-width:1600px;margin:0 auto;width:100%}.eyebrow{color:var(--blue);font-weight:800;font-size:11px;letter-spacing:1.3px;text-transform:uppercase;margin:2px 0 12px}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px;margin:0 0 10px}h2{font-size:20px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 26px;line-height:1.6}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}.panel,.card{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px rgba(20,35,60,.035)}.quiz-panel{padding:27px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.tag{background:#eef2ff;color:#3456b4;border-radius:30px;padding:7px 12px;font-size:11px;font-weight:800}.counter{font-size:12px;color:var(--muted)}.progress{height:7px;background:#edf0f5;border-radius:20px;overflow:hidden;margin-bottom:28px}.progress>div{height:100%;background:var(--blue);width:0;transition:width .2s}.qnum{font-size:11px;color:#6a7688;font-weight:800;margin-bottom:12px}.question{font-size:21px;line-height:1.45;margin:0 0 23px}.options{display:grid;gap:11px}.option{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:white;border:1px solid #e2e6ed;border-radius:12px;padding:13px 15px;min-height:58px;cursor:pointer;color:#293548;font-size:14px;transition:.15s}.option:hover:not(:disabled){border-color:#8ea5ed;background:#fbfcff}.option.selected{border-color:#6f8ce6;background:#f7f9ff;box-shadow:0 0 0 1px #6f8ce6}.option:disabled{cursor:default}.letter{width:29px;height:29px;border-radius:9px;background:#f0f2f6;display:grid;place-items:center;font-weight:800;font-size:12px;color:#596579;flex-shrink:0}.option.correct{border-color:#53b77c;background:var(--greenbg)}.option.correct .letter{background:#d1f0dc;color:var(--green)}.option.wrong{border-color:#e28a8e;background:var(--redbg)}.option.wrong .letter{background:#ffdddd;color:var(--red)}.feedback{display:none;margin-top:18px;padding:15px 16px;border-radius:12px;font-size:13px;line-height:1.6}.feedback.show{display:block}.feedback.good{background:var(--greenbg);color:#17643b}.feedback.bad{background:var(--redbg);color:#8f3036}.feedback strong{display:block;margin-bottom:4px}.actions{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #edf0f4;margin-top:24px;padding-top:20px}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:13px;cursor:pointer}.btn:disabled{opacity:.42;cursor:not-allowed}.primary{background:var(--blue);color:white}.secondary{background:#f1f3f7;color:#4b586b}.outline{background:white;border:1px solid var(--line);color:#43516a}.rightcol{display:grid;gap:14px}.info{padding:20px}.info h3{font-size:12px;margin:0 0 14px}.stat{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #eff1f5;font-size:12px;color:#667184}.stat b{color:#202b3d}.info ol{padding-left:18px;color:#687386;font-size:12px;line-height:1.9;margin:0}.muted{color:var(--muted)}.hidden{display:none!important}.welcome-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin:24px 0}.topic{padding:20px;cursor:pointer;transition:.15s}.topic:hover{transform:translateY(-2px);border-color:#a8b8eb}.topic .topic-count{font-size:12px;color:var(--muted);margin-top:8px}.topic .topic-title{font-weight:800;margin-top:10px}.topic .topic-icon{width:38px;height:38px;border-radius:11px;background:var(--blue2);display:grid;place-items:center;color:var(--blue);font-weight:900}.dashboard-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.metric{padding:18px}.metric small{color:var(--muted);font-size:12px}.metric strong{display:block;font-size:25px;margin-top:6px}.review-item{padding:18px;border-bottom:1px solid var(--line)}.review-item:last-child{border:0}.review-item h3{font-size:15px;line-height:1.5;margin:0 0 10px}.answerline{font-size:13px;margin:5px 0}.pill{font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px}.pill.good{background:var(--greenbg);color:var(--green)}.pill.bad{background:var(--redbg);color:var(--red)}.pill.skip{background:#f0f2f6;color:#657184}.empty{padding:35px;text-align:center;color:var(--muted)}.footer-note{font-size:11px;color:#8993a2;margin-top:24px}
 @media(max-width:900px){.sidebar{width:205px}.layout{grid-template-columns:1fr}.rightcol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.app{display:block}.sidebar{width:100%;padding:14px;display:block}.brand{padding:0 6px 12px}.brand span{display:inline;margin-left:7px}.nav-label,.side-note{display:none}.nav{display:flex;gap:5px}.nav button{padding:10px 11px;text-align:center;font-size:12px}.layout{display:block}.rightcol{grid-template-columns:1fr 1fr;margin-top:14px}.quiz-panel{padding:18px}.question{font-size:18px}.dashboard-stats{grid-template-columns:1fr}.actions .btn{padding:11px 12px}}
-</style>
+ *{-webkit-user-drag:none} button,input,textarea{user-select:auto;-webkit-user-select:auto}</style>
 </head>
 <body>
 <div class="app">
@@ -32,7 +32,7 @@ main{flex:1;min-width:0;padding:34px clamp(18px,5vw,72px);max-width:1600px;margi
   <p class="sub" id="page-subtitle">Choose one option and select “Check answer” to reveal the correct answer and explanation before moving on.</p>
   <div class="layout">
     <section class="panel quiz-panel">
-      <div class="topline"><span class="tag" id="category">Quantitative Ability</span><span class="counter" id="counter">Question 1 of 27</span></div>
+      <div class="topline"><span class="tag" id="category">Quantitative Ability</span><span class="counter" id="counter">Question 1 of 30</span></div>
       <div class="progress"><div id="progressbar"></div></div>
       <div class="qnum" id="qnumber">QUESTION 01</div>
       <p class="question" id="question">Loading question…</p>
@@ -49,9 +49,9 @@ main{flex:1;min-width:0;padding:34px clamp(18px,5vw,72px);max-width:1600px;margi
     </section>
     <aside class="rightcol">
       <div class="card info"><h3>SESSION OVERVIEW</h3>
-        <div class="stat"><span>Questions in quiz</span><b id="totalStat">27</b></div>
+        <div class="stat"><span>Questions in quiz</span><b id="totalStat">30</b></div>
         <div class="stat"><span>Checked</span><b id="checkedStat">0</b></div>
-        <div class="stat"><span>Remaining</span><b id="remainingStat">27</b></div>
+        <div class="stat"><span>Remaining</span><b id="remainingStat">30</b></div>
       </div>
       <div class="card info"><h3>HOW IT WORKS</h3>
         <ol><li>Select one answer.</li><li>Click Check answer.</li><li>Read the explanation.</li><li>Continue to the next question.</li></ol>
@@ -65,7 +65,7 @@ main{flex:1;min-width:0;padding:34px clamp(18px,5vw,72px);max-width:1600px;margi
   <div class="eyebrow">YOUR WORKSPACE</div><h1>Placement preparation dashboard</h1>
   <p class="sub">Choose a subject to practise or continue the complete placement paper.</p>
   <div class="dashboard-stats">
-    <div class="card metric"><small>Total questions</small><strong>27</strong></div>
+    <div class="card metric"><small>Total questions</small><strong>30</strong></div>
     <div class="card metric"><small>Questions checked this session</small><strong id="dashChecked">0</strong></div>
     <div class="card metric"><small>Latest score</small><strong id="dashScore">—</strong></div>
   </div>
@@ -111,6 +111,9 @@ const questions = [
 {c:"Verbal Ability",q:"Choose the synonym of “concise”.",o:["Brief","Confusing","Lengthy","Unclear"],a:0,e:"Concise means expressing something clearly in few words. Brief is the closest synonym."},
 {c:"Verbal Ability",q:"Choose the antonym of “expand”.",o:["Extend","Increase","Contract","Enlarge"],a:2,e:"Contract means to become smaller, which is the opposite of expand."},
 {c:"Verbal Ability",q:"Choose the grammatically correct sentence.",o:["She don't like coffee.","She doesn't likes coffee.","She doesn't like coffee.","She not like coffee."],a:2,e:"With third-person singular subject 'she', use 'doesn't' followed by the base verb 'like'."}
+,{c:"Computer Science",q:"Which OSI layer is responsible for end-to-end communication and reliability?",o:["Network layer","Transport layer","Session layer","Data link layer"],a:1,e:"The Transport layer provides end-to-end delivery, segmentation, flow control, and reliability through protocols such as TCP."}
+,{c:"Programming",q:"What is the output of: int a = 10; int *p = &a; cout << *p;",o:["Address of a","0","10","Compilation error"],a:2,e:"The address-of operator (&) stores the address of a in p. The dereference operator (*) accesses the value at that address, which is 10."}
+,{c:"Logical Reasoning",q:"Find the missing number: 3, 9, 27, 81, ?",o:["162","189","243","324"],a:2,e:"Each term is multiplied by 3: 3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81, and 81 × 3 = 243."}
 ];
 let current=0, selected=Array(questions.length).fill(null), checked=Array(questions.length).fill(false), latest=null, activeIndices=questions.map((_,i)=>i);
 const $=id=>document.getElementById(id);
@@ -133,6 +136,20 @@ function renderResults(){let r=latest;try{if(!r)r=JSON.parse(localStorage.getIte
  r.indices.forEach((idx,n)=>{const q=questions[idx],wasChecked=r.checked[idx],ans=r.selected[idx],correct=wasChecked&&ans===q.a;out+=`<div class="review-item"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:9px"><span class="muted" style="font-size:11px">${q.c} · Question ${n+1}</span><span class="pill ${!wasChecked?"skip":correct?"good":"bad"}">${!wasChecked?"Unanswered":correct?"Correct":"Incorrect"}</span></div><h3>${escapeHtml(q.q)}</h3><div class="answerline">Your answer: <b>${ans===null?"Not answered":escapeHtml(q.o[ans])}</b></div><div class="answerline">Correct answer: <b>${"ABCD"[q.a]}. ${escapeHtml(q.o[q.a])}</b></div><div class="answerline muted" style="margin-top:9px">Explanation: ${escapeHtml(q.e)}</div></div>`});$("resultsContent").innerHTML=out}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function downloadReview(type){let r=latest;try{if(!r)r=JSON.parse(localStorage.getItem("placementQuizLatest"))}catch(e){}if(!r)return;let rows=[["Question","Topic","Your answer","Correct answer","Status","Explanation"]];r.indices.forEach((idx,n)=>{const q=questions[idx],ans=r.selected[idx],ok=r.checked[idx]&&ans===q.a;rows.push([q.q,q.c,ans===null?"Unanswered":q.o[ans],q.o[q.a],!r.checked[idx]?"Unanswered":ok?"Correct":"Incorrect",q.e])});let content,name,mime;if(type==="csv"){content=rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\r\n");name="placement-quiz-results.csv";mime="text/csv"}else{content=`MICROSOFT PLACEMENT QUIZ - REVIEW\nDate: ${r.date}\nScore: ${r.correct}/${r.total}\nCorrect: ${r.correct} | Incorrect: ${r.wrong} | Unanswered: ${r.unanswered}\n\n`+r.indices.map((idx,n)=>{const q=questions[idx],ans=r.selected[idx];return `QUESTION ${n+1} [${q.c}]\n${q.q}\nYour answer: ${ans===null?"Unanswered":q.o[ans]}\nCorrect answer: ${"ABCD"[q.a]}. ${q.o[q.a]}\nExplanation: ${q.e}\n`}).join("\n");name="placement-quiz-review.txt";mime="text/plain"}const blob=new Blob([content],{type:mime});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+
+// Discourage copying quiz questions and answer text in the interface.
+// This is a UI restriction, not security: browser developer tools can still expose page source.
+document.addEventListener("contextmenu", e => e.preventDefault());
+document.addEventListener("copy", e => e.preventDefault());
+document.addEventListener("cut", e => e.preventDefault());
+document.addEventListener("selectstart", e => e.preventDefault());
+document.addEventListener("keydown", e => {
+  const key = e.key.toLowerCase();
+  if ((e.ctrlKey || e.metaKey) && ["c", "x", "a", "s", "u"].includes(key)) {
+    e.preventDefault();
+  }
+});
+
 startAll();
 </script>
 </body>
